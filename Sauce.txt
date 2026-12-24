@@ -1,0 +1,11 @@
+PlayMusic Telegram Edition V5 renewal configuration
+NOTE: Unsigned metadata. Pickle.dat + Jam.sig are authoritative; Sauce.txt is never trusted for validity.
+format: 1
+sequence: 3
+expiry: 2026-12-24T21:30:00+05:30
+expiry_display_ist: 2026-12-24 21:30:00 IST
+warning_days: 7
+repository: https://github.com/chandani0kumari/Testing-Chandani0Kumari
+public_key_fingerprint_sha256: 139e3940e64b5491722088d9a0d741628fc826e09475d341a780acde3c4b8070
+generated_utc: 2026-12-24T14:42:49Z
+expiry_enforcement: always enabled
